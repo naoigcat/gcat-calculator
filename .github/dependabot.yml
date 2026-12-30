@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: swift
+    directory: /.project
+    schedule:
+      interval: weekly
