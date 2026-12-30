@@ -7,7 +7,7 @@ public let package = Package(
     name: "Package",
     platforms: [.iOS(.v15)],
     dependencies: [
-        .package(url: "https://github.com/realm/SwiftLint.git", "0.49.0"..<"0.50.0"),
+        .package(url: "https://github.com/realm/SwiftLint.git", "0.49.0"..<"1.0.0"),
     ],
     targets: [
         .target(
